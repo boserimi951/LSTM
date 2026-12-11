@@ -75,15 +75,7 @@ The trained model is evaluated using the held-out test dataset.
 
 Mean Squared Error (MSE) is used as the evaluation metric.
 
-\[
-MSE = \frac{1}{N}\sum_{i=1}^{N}(y_i-\hat{y}_i)^2
-\]
-
-Where:
-
-- \(N\) = Number of test samples
-- \(y_i\) = Actual value
-- \(\hat{y}_i\) = Predicted value
+<img width="2172" height="724" alt="Mean Squared Error Equation" src="https://github.com/user-attachments/assets/443f3a1a-02bc-453f-b343-b812bd8f1d2f" />
 
 A lower MSE indicates that predictions are closer to the actual values.
 
